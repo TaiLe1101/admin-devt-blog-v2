@@ -1,0 +1,601 @@
+{
+  "common": {
+    "male": "Nam",
+    "female": "Nữ",
+    "loading": "Đang tải...",
+    "success_action": "Thao tác thành công",
+    "fail_action": "Thao tác thất bại",
+    "add_button": "Thêm",
+    "edit_button": "Sửa",
+    "delete_button": "Xóa",
+    "update_button": "Cập nhật",
+    "save_button": "Lưu",
+    "cancel_button": "Hủy",
+    "confirm_button": "Xác nhận",
+    "back_button": "Quay lại",
+    "search": "Tìm kiếm",
+    "filter": "Lọc",
+    "select": "Chọn",
+    "clear": "Xóa",
+    "all": "Tất cả",
+    "none": "Không có",
+    "yes": "Có",
+    "no": "Không",
+    "status": "Trạng thái",
+    "active": "Hoạt động",
+    "inactive": "Không hoạt động",
+    "created_at": "Ngày tạo",
+    "updated_at": "Ngày cập nhật",
+    "description": "Mô tả",
+    "actions": "Hành động",
+    "button": {
+      "add": "Thêm",
+      "edit": "Sửa",
+      "delete": "Xóa",
+      "submit": "Gửi",
+      "cancel": "Hủy",
+      "yes": "Có",
+      "no": "Không"
+    },
+    "messages": {
+      "success": {
+        "fetch": "{{entity}} đã được lấy thành công.",
+        "create": "{{entity}} đã được tạo thành công.",
+        "update": "{{entity}} đã được cập nhật thành công.",
+        "delete": "{{entity}} đã được xóa thành công."
+      },
+      "validation": {
+        "required": "{{field}} là bắt buộc.",
+        "minLength": "{{field}} phải có ít nhất {{length}} ký tự.",
+        "maxLength": "{{field}} không được vượt quá {{length}} ký tự.",
+        "email": "{{field}} phải là một địa chỉ email hợp lệ."
+      }
+    }
+  },
+
+  "auth": {
+    "login": "Đăng nhập",
+    "logout": "Đăng xuất",
+    "username": "Tên đăng nhập",
+    "password": "Mật khẩu",
+    "remember_me": "Ghi nhớ đăng nhập",
+    "forgot_password": "Quên mật khẩu?",
+    "welcome_back": "Chào mừng trở lại",
+    "please_login": "Vui lòng đăng nhập để tiếp tục",
+    "invalid_credentials": "Tên đăng nhập hoặc mật khẩu không đúng",
+    "login_success": "Đăng nhập thành công",
+    "logout_success": "Đăng xuất thành công",
+    "myAccount": "Tài khoản của tôi",
+    "profile": "Hồ sơ"
+  },
+
+  "home": {
+    "title": "Bảng điều khiển",
+    "welcomeMessage": "Chào mừng đến với Bảng điều khiển Quản trị"
+  },
+
+  "dashboard": {
+    "title": "Bảng điều khiển",
+    "overview": "Tổng quan",
+    "statistics": "Thống kê",
+    "recent_activities": "Hoạt động gần đây",
+    "quick_actions": "Hành động nhanh"
+  },
+
+  "sidebar": {
+    "userManagement": "Quản lý Người dùng",
+    "userList": "Danh sách Người dùng",
+    "changeWalletUser": "Thay đổi Ví",
+    "awardWinner": "Người thắng giải",
+    "userTransaction": "Giao dịch Người dùng",
+    "userOrder": "Đơn hàng Người dùng",
+    "productManagement": "Quản lý Sản phẩm",
+    "productList": "Danh sách Sản phẩm",
+    "brandList": "Danh sách Thương hiệu",
+    "categoryList": "Danh sách Danh mục",
+    "staffManagement": "Quản lý Nhân viên",
+    "staffList": "Danh sách Nhân viên",
+    "addStaff": "Thêm Nhân viên",
+    "staffPosition": "Chức vụ Nhân viên",
+    "permissionManagement": "Quản lý Quyền",
+    "articleManagement": "Quản lý Bài viết",
+    "articleCategory": "Danh mục Bài viết",
+    "autoManagement": "Quản lý Tự động",
+    "chatCSKH": "Chat Chăm sóc Khách hàng",
+    "systemManagement": "Quản lý Hệ thống",
+    "systemConfig": "Cấu hình Hệ thống",
+    "uploadConfig": "Cấu hình Tải lên",
+    "otpConfig": "Cấu hình OTP",
+    "emailConfig": "Cấu hình Email",
+    "paymentConfig": "Cấu hình Thanh toán",
+    "notificationManagement": "Quản lý Thông báo"
+  },
+
+  "productManagement": {
+    "title": "Quản lý Sản phẩm",
+    "product_management": "Quản lý Sản phẩm",
+    "button": {
+      "addProduct": "Thêm Sản phẩm"
+    },
+    "sidebar": {
+      "productManagement": "Quản lý Sản phẩm",
+      "productList": "Danh sách Sản phẩm",
+      "brandList": "Danh sách Thương hiệu",
+      "categoryList": "Danh sách Danh mục"
+    },
+    "table": {
+      "columns": {
+        "name": "Tên",
+        "price": "Giá",
+        "thumbnail": "Hình thu nhỏ",
+        "category": "Danh mục",
+        "brand": "Thương hiệu",
+        "stock": "Kho",
+        "description": "Mô tả",
+        "status": "Trạng thái",
+        "actions": "Hành động"
+      }
+    },
+    "form": {
+      "title": "Thông tin Sản phẩm",
+      "addTitle": "Thêm Sản phẩm mới",
+      "editTitle": "Sửa Sản phẩm",
+      "fields": {
+        "name": "Tên Sản phẩm",
+        "price": "Giá",
+        "category": "Danh mục",
+        "brand": "Thương hiệu",
+        "description": "Mô tả",
+        "thumbnail": "Hình ảnh Sản phẩm",
+        "stock": "Số lượng Kho",
+        "status": "Trạng thái"
+      },
+      "placeholder": {
+        "name": "Nhập tên sản phẩm",
+        "price": "Nhập giá",
+        "category": "Chọn danh mục",
+        "brand": "Chọn thương hiệu",
+        "description": "Nhập mô tả sản phẩm",
+        "stock": "Nhập số lượng kho"
+      }
+    }
+  },
+
+  "brandsManagement": {
+    "title": "Quản lý Thương hiệu",
+    "brands_management": "Quản lý Thương hiệu",
+    "button": {
+      "addBrand": "Thêm Thương hiệu"
+    },
+    "table": {
+      "columns": {
+        "name": "Tên Thương hiệu",
+        "logo": "Logo",
+        "description": "Mô tả",
+        "status": "Trạng thái",
+        "actions": "Hành động"
+      }
+    },
+    "form": {
+      "title": "Thông tin Thương hiệu",
+      "addTitle": "Thêm Thương hiệu mới",
+      "editTitle": "Sửa Thương hiệu",
+      "fields": {
+        "name": "Tên Thương hiệu",
+        "logo": "Logo Thương hiệu",
+        "description": "Mô tả",
+        "status": "Trạng thái"
+      },
+      "placeholder": {
+        "name": "Nhập tên thương hiệu",
+        "description": "Nhập mô tả thương hiệu"
+      }
+    }
+  },
+
+  "categoryManagement": {
+    "title": "Quản lý Danh mục",
+    "category_management": "Quản lý Danh mục",
+    "category_name": "Tên Danh mục",
+    "category_model": "Mô hình",
+    "category_parentid": "ID Cha",
+    "category_info": "Thông tin",
+    "button": {
+      "addCategory": "Thêm Danh mục"
+    },
+    "table": {
+      "columns": {
+        "name": "Tên Danh mục",
+        "parent": "Danh mục Cha",
+        "description": "Mô tả",
+        "status": "Trạng thái",
+        "actions": "Hành động"
+      }
+    },
+    "form": {
+      "title": "Thông tin Danh mục",
+      "addTitle": "Thêm Danh mục mới",
+      "editTitle": "Sửa Danh mục",
+      "fields": {
+        "name": "Tên Danh mục",
+        "parent": "Danh mục Cha",
+        "description": "Mô tả",
+        "icon": "Icon Danh mục",
+        "status": "Trạng thái"
+      },
+      "placeholder": {
+        "name": "Nhập tên danh mục",
+        "parent": "Chọn danh mục cha",
+        "description": "Nhập mô tả danh mục"
+      }
+    }
+  },
+
+  "userManagement": {
+    "title": "Quản lý Người dùng",
+    "user_management": "Quản lý Người dùng",
+    "change_wallet_user": "Thay đổi Ví Người dùng",
+    "button": {
+      "addUser": "Thêm Người dùng",
+      "changeWallet": "Thay đổi Ví"
+    },
+    "table": {
+      "columns": {
+        "id": "ID",
+        "username": "Tên đăng nhập",
+        "email": "Email",
+        "fullname": "Họ tên",
+        "phone": "Số điện thoại",
+        "wallet": "Số dư Ví",
+        "status": "Trạng thái",
+        "created_at": "Ngày tạo",
+        "actions": "Hành động"
+      }
+    },
+    "form": {
+      "title": "Thông tin Người dùng",
+      "addTitle": "Thêm Người dùng mới",
+      "editTitle": "Sửa Người dùng",
+      "fields": {
+        "username": "Tên đăng nhập",
+        "email": "Email",
+        "password": "Mật khẩu",
+        "confirmPassword": "Xác nhận Mật khẩu",
+        "fullname": "Họ tên",
+        "phone": "Số điện thoại",
+        "avatar": "Ảnh đại diện",
+        "wallet": "Số dư Ví",
+        "status": "Trạng thái"
+      },
+      "placeholder": {
+        "username": "Nhập tên đăng nhập",
+        "email": "Nhập địa chỉ email",
+        "password": "Nhập mật khẩu",
+        "confirmPassword": "Xác nhận mật khẩu",
+        "fullname": "Nhập họ tên",
+        "phone": "Nhập số điện thoại",
+        "wallet": "Nhập số dư ví"
+      }
+    }
+  },
+
+  "awardWinner": {
+    "title": "Người thắng giải",
+    "award_winner": "Người thắng giải",
+    "table": {
+      "columns": {
+        "user": "Người dùng",
+        "award": "Giải thưởng",
+        "amount": "Số tiền",
+        "date": "Ngày",
+        "status": "Trạng thái",
+        "actions": "Hành động"
+      }
+    }
+  },
+
+  "systemManagement": {
+    "title": "Quản lý Hệ thống"
+  },
+
+  "articleManagement": {
+    "title": "Quản lý Bài viết",
+    "article_management": "Quản lý Bài viết",
+    "article_category": "Danh mục Bài viết",
+    "button": {
+      "addArticle": "Thêm Bài viết",
+      "addCategory": "Thêm Danh mục"
+    },
+    "table": {
+      "columns": {
+        "title": "Tiêu đề",
+        "category": "Danh mục",
+        "author": "Tác giả",
+        "status": "Trạng thái",
+        "published_at": "Ngày xuất bản",
+        "actions": "Hành động"
+      }
+    },
+    "form": {
+      "title": "Thông tin Bài viết",
+      "addTitle": "Thêm Bài viết mới",
+      "editTitle": "Sửa Bài viết",
+      "fields": {
+        "title": "Tiêu đề",
+        "category": "Danh mục",
+        "content": "Nội dung",
+        "excerpt": "Tóm tắt",
+        "featured_image": "Ảnh đại diện",
+        "status": "Trạng thái",
+        "tags": "Thẻ"
+      },
+      "placeholder": {
+        "title": "Nhập tiêu đề bài viết",
+        "category": "Chọn danh mục",
+        "content": "Nhập nội dung bài viết",
+        "excerpt": "Nhập tóm tắt bài viết",
+        "tags": "Nhập thẻ, cách nhau bằng dấu phẩy"
+      }
+    }
+  },
+
+  "autoManagement": {
+    "title": "Quản lý Tự động",
+    "auto_management": "Quản lý Tự động",
+    "settings": "Cài đặt Tự động",
+    "enable_auto": "Bật chế độ Tự động",
+    "auto_interval": "Khoảng thời gian Tự động",
+    "auto_actions": "Hành động Tự động"
+  },
+
+  "chatCustomerService": {
+    "title": "Chăm sóc Khách hàng",
+    "chat_cskh": "Chăm sóc Khách hàng",
+    "online_users": "Người dùng Trực tuyến",
+    "chat_history": "Lịch sử Chat",
+    "send_message": "Gửi tin nhắn",
+    "type_message": "Nhập tin nhắn của bạn..."
+  },
+
+  "staffManagement": {
+    "title": "Quản lý Nhân viên",
+    "sidebar": {
+      "staffList": "Danh sách Nhân viên",
+      "addStaff": "Thêm Nhân viên"
+    },
+    "button": {
+      "addStaff": "Thêm Nhân viên"
+    },
+    "table": {
+      "columns": {
+        "fullname": "Họ tên",
+        "username": "Tên đăng nhập",
+        "phoneNumber": "Số điện thoại",
+        "roomName": "Tên phòng",
+        "role": "Vai trò",
+        "status": "Trạng thái",
+        "actions": "Hành động"
+      }
+    },
+    "form": {
+      "title": "Thêm Nhân viên",
+      "editTitle": "Sửa Nhân viên",
+      "fields": {
+        "avatar": "Ảnh đại diện",
+        "role": "Vai trò",
+        "username": "Tên đăng nhập",
+        "password": "Mật khẩu",
+        "fullname": "Họ tên",
+        "phoneNumber": "Số điện thoại",
+        "roomName": "Tên phòng",
+        "gender": "Giới tính",
+        "address": "Địa chỉ",
+        "email": "Email",
+        "status": "Trạng thái"
+      },
+      "placeholder": {
+        "avatar": "Chọn ảnh đại diện",
+        "username": "Nhập tên đăng nhập",
+        "password": "Nhập mật khẩu",
+        "fullname": "Nhập họ tên",
+        "phoneNumber": "Nhập số điện thoại",
+        "roomName": "Nhập tên phòng",
+        "address": "Nhập địa chỉ",
+        "email": "Nhập địa chỉ email"
+      }
+    }
+  },
+
+  "staffPosition": {
+    "title": "Chức vụ Nhân viên",
+    "sidebar": {
+      "staffList": "Danh sách Chức vụ"
+    },
+    "button": {
+      "add": "Thêm Chức vụ"
+    },
+    "modalTitle": "Thêm Chức vụ",
+    "modalTitleEdit": "Sửa Chức vụ",
+    "table": {
+      "columns": {
+        "name": "Tên Chức vụ",
+        "description": "Mô tả",
+        "permissions": "Quyền",
+        "created_at": "Ngày tạo",
+        "actions": "Hành động"
+      }
+    },
+    "form": {
+      "fields": {
+        "name": "Tên Chức vụ",
+        "description": "Mô tả"
+      },
+      "placeholder": {
+        "name": "Nhập tên chức vụ",
+        "description": "Nhập mô tả chức vụ"
+      }
+    }
+  },
+
+  "permissionManagement": {
+    "title": "Quản lý Quyền",
+    "save": "Lưu Quyền",
+    "role": "Vai trò",
+    "permissions": "Quyền",
+    "available": "Quyền khả dụng",
+    "assigned": "Quyền đã gán",
+    "select_role": "Chọn vai trò để quản lý quyền"
+  },
+
+  "notificationManagement": {
+    "title": "Quản lý Thông báo",
+    "notification_management": "Quản lý Thông báo",
+    "button": {
+      "addNotification": "Thêm Thông báo",
+      "sendNotification": "Gửi Thông báo"
+    },
+    "table": {
+      "columns": {
+        "title": "Tiêu đề",
+        "message": "Tin nhắn",
+        "type": "Loại",
+        "target": "Đối tượng",
+        "status": "Trạng thái",
+        "created_at": "Ngày tạo",
+        "actions": "Hành động"
+      }
+    },
+    "form": {
+      "title": "Thông tin Thông báo",
+      "addTitle": "Thêm Thông báo mới",
+      "editTitle": "Sửa Thông báo",
+      "fields": {
+        "title": "Tiêu đề",
+        "message": "Tin nhắn",
+        "type": "Loại",
+        "target": "Đối tượng",
+        "scheduled_at": "Lên lịch lúc"
+      },
+      "placeholder": {
+        "title": "Nhập tiêu đề thông báo",
+        "message": "Nhập nội dung thông báo",
+        "type": "Chọn loại thông báo",
+        "target": "Chọn đối tượng"
+      }
+    }
+  },
+
+  "transactionManagement": {
+    "title": "Quản lý Giao dịch",
+    "table": {
+      "columns": {
+        "id": "ID Giao dịch",
+        "user": "Người dùng",
+        "type": "Loại",
+        "amount": "Số tiền",
+        "status": "Trạng thái",
+        "date": "Ngày",
+        "description": "Mô tả",
+        "actions": "Hành động"
+      }
+    }
+  },
+
+  "orderManagement": {
+    "title": "Quản lý Đơn hàng",
+    "table": {
+      "columns": {
+        "id": "ID Đơn hàng",
+        "user": "Khách hàng",
+        "products": "Sản phẩm",
+        "total": "Tổng tiền",
+        "status": "Trạng thái",
+        "created_at": "Ngày đặt",
+        "actions": "Hành động"
+      }
+    },
+    "status": {
+      "pending": "Chờ xử lý",
+      "processing": "Đang xử lý",
+      "shipped": "Đã gửi",
+      "delivered": "Đã giao",
+      "cancelled": "Đã hủy"
+    }
+  },
+
+  "uploadManagement": {
+    "title": "Quản lý Tải lên",
+    "button": {
+      "upload": "Tải lên File",
+      "selectFile": "Chọn File"
+    },
+    "messages": {
+      "uploadSuccess": "Tải lên file thành công",
+      "uploadFailed": "Tải lên file thất bại",
+      "invalidFormat": "Định dạng file không hợp lệ",
+      "fileTooLarge": "Kích thước file quá lớn"
+    }
+  },
+
+  "navigation": {
+    "home": "Trang chủ",
+    "dashboard": "Bảng điều khiển",
+    "products": "Sản phẩm",
+    "users": "Người dùng",
+    "staff": "Nhân viên",
+    "system": "Hệ thống",
+    "articles": "Bài viết",
+    "orders": "Đơn hàng",
+    "reports": "Báo cáo",
+    "settings": "Cài đặt"
+  },
+
+  "breadcrumb": {
+    "home": "Trang chủ",
+    "user_management": "Quản lý Người dùng",
+    "product_management": "Quản lý Sản phẩm",
+    "staff_management": "Quản lý Nhân viên",
+    "article_management": "Quản lý Bài viết",
+    "auto_management": "Quản lý Tự động",
+    "system_management": "Quản lý Hệ thống",
+    "chat_cskh": "Chat Chăm sóc Khách hàng"
+  },
+
+  "pagination": {
+    "total": "Tổng {{total}} mục",
+    "itemsPerPage": "Mục trên trang",
+    "showTotal": "Hiển thị {{from}} đến {{to}} của {{total}} mục",
+    "previous": "Trước",
+    "next": "Tiếp"
+  },
+
+  "status": {
+    "active": "Hoạt động",
+    "inactive": "Không hoạt động",
+    "pending": "Chờ xử lý",
+    "approved": "Đã duyệt",
+    "rejected": "Đã từ chối",
+    "draft": "Bản nháp",
+    "published": "Đã xuất bản",
+    "archived": "Đã lưu trữ"
+  },
+
+  "errors": {
+    "404": "Không tìm thấy trang",
+    "403": "Truy cập bị cấm",
+    "500": "Lỗi máy chủ nội bộ",
+    "network": "Lỗi mạng",
+    "unknown": "Đã xảy ra lỗi không xác định",
+    "validation": "Lỗi xác thực"
+  },
+
+  "confirmations": {
+    "delete": "Bạn có chắc chắn muốn xóa mục này?",
+    "save": "Bạn có chắc chắn muốn lưu thay đổi?",
+    "cancel": "Bạn có chắc chắn muốn hủy?",
+    "logout": "Bạn có chắc chắn muốn đăng xuất?"
+  },
+  "notification": {
+    "add_button": "Thêm"
+  }
+}

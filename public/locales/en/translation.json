@@ -1,0 +1,539 @@
+{
+  "common": {
+    "minute": "Minute",
+    "male": "Male",
+    "female": "Female",
+    "loading": "Loading...",
+    "success_action": "Operation completed successfully",
+    "fail_action": "Operation failed",
+    "add_button": "Add",
+    "edit_button": "Edit",
+    "delete_button": "Delete",
+    "update_button": "Update",
+    "save_button": "Save",
+    "cancel_button": "Cancel",
+    "confirm_button": "Confirm",
+    "back_button": "Back",
+    "search": "Search",
+    "filter": "Filter",
+    "select": "Select",
+    "clear": "Clear",
+    "all": "All",
+    "none": "None",
+    "yes": "Yes",
+    "no": "No",
+    "online": "Online",
+    "offline": "Offline",
+    "status": "Status",
+    "active": "Active",
+    "inactive": "Inactive",
+    "created_at": "Created At",
+    "updated_at": "Updated At",
+    "description": "Description",
+    "actions": "Actions",
+    "button": {
+      "add": "Add",
+      "edit": "Edit",
+      "delete": "Delete",
+      "submit": "Submit",
+      "cancel": "Cancel",
+      "yes": "Yes",
+      "no": "No",
+      "send": "Send",
+      "login": "Login"
+    },
+
+    "messages": {
+      "success": {
+        "fetch": "{{entity}} fetched successfully.",
+        "create": "{{entity}} created successfully.",
+        "update": "{{entity}} updated successfully.",
+        "delete": "{{entity}} deleted successfully."
+      },
+      "validation": {
+        "required": "{{field}} is required.",
+        "minLength": "{{field}} must be at least {{length}} characters.",
+        "maxLength": "{{field}} must be at most {{length}} characters.",
+        "email": "{{field}} must be a valid email address."
+      }
+    }
+  },
+
+  "auth": {
+    "login": "Login",
+    "logout": "Logout",
+    "username": "Username",
+    "password": "Password",
+    "remember_me": "Remember me",
+    "forgot_password": "Forgot password?",
+    "welcomeBack": "Admin",
+    "please_login": "Please login to continue",
+    "invalid_credentials": "Invalid username or password",
+    "login_success": "Login successful",
+    "logout_success": "Logout successful",
+    "myAccount": "My Account",
+    "profile": "Profile",
+    "form": {
+      "fields": {
+        "username": "Username",
+        "password": "Password"
+      }
+    }
+  },
+
+  "home": {
+    "title": "Dashboard",
+    "welcomeMessage": "Welcome to the Admin Dashboard"
+  },
+
+  "productManagement": {
+    "title": "Product Management",
+    "product_management": "Product Management",
+    "button": {
+      "addProduct": "Add Product"
+    },
+    "sidebar": {
+      "productManagement": "Product Management",
+      "productList": "Product List",
+      "brandList": "Brand List",
+      "categoryList": "Category List"
+    },
+    "table": {
+      "columns": {
+        "name": "Name",
+        "price": "Price",
+        "thumbnail": "Thumbnail",
+        "category": "Category",
+        "brand": "Brand",
+        "stock": "Stock",
+        "description": "Description",
+        "status": "Status",
+        "actions": "Actions"
+      }
+    },
+    "form": {
+      "title": "Product Information",
+      "addTitle": "Add New Product",
+      "editTitle": "Edit Product",
+      "fields": {
+        "name": "Product Name",
+        "price": "Price",
+        "category": "Category",
+        "brand": "Brand",
+        "description": "Description",
+        "thumbnail": "Product Image",
+        "stock": "Stock Quantity",
+        "status": "Status"
+      },
+      "placeholder": {
+        "name": "Enter product name",
+        "price": "Enter price",
+        "category": "Select category",
+        "brand": "Select brand",
+        "description": "Enter product description",
+        "stock": "Enter stock quantity"
+      }
+    }
+  },
+
+  "brandsManagement": {
+    "title": "Brand Management",
+    "brands_management": "Brand Management",
+    "button": {
+      "addBrand": "Add Brand"
+    },
+    "table": {
+      "columns": {
+        "name": "Brand Name",
+        "logo": "Logo",
+        "description": "Description",
+        "status": "Status",
+        "actions": "Actions"
+      }
+    },
+    "form": {
+      "title": "Brand Information",
+      "addTitle": "Add New Brand",
+      "editTitle": "Edit Brand",
+      "fields": {
+        "name": "Brand Name",
+        "logo": "Brand Logo",
+        "description": "Description",
+        "status": "Status"
+      },
+      "placeholder": {
+        "name": "Enter brand name",
+        "description": "Enter brand description"
+      }
+    }
+  },
+
+  "categoryManagement": {
+    "title": "Category Management",
+    "category_management": "Category Management",
+    "category_name": "Category Name",
+    "category_model": "Model",
+    "category_parentid": "Parent ID",
+    "category_info": "Information",
+    "button": {
+      "addCategory": "Add Category"
+    },
+    "table": {
+      "columns": {
+        "name": "Category Name",
+        "parent": "Parent Category",
+        "description": "Description",
+        "status": "Status",
+        "actions": "Actions"
+      }
+    },
+    "form": {
+      "title": "Category Information",
+      "addTitle": "Add New Category",
+      "editTitle": "Edit Category",
+      "fields": {
+        "name": "Category Name",
+        "parent": "Parent Category",
+        "description": "Description",
+        "icon": "Category Icon",
+        "status": "Status"
+      },
+      "placeholder": {
+        "name": "Enter category name",
+        "parent": "Select parent category",
+        "description": "Enter category description"
+      }
+    }
+  },
+
+  "userManagement": {
+    "title": "User Management",
+    "user_management": "User Management",
+    "change_wallet_user": "Change Wallet User",
+    "button": {
+      "addUser": "Add User",
+      "changeWallet": "Change Wallet"
+    },
+    "table": {
+      "columns": {
+        "id": "ID",
+        "username": "Username",
+        "email": "Email",
+        "fullname": "Full Name",
+        "phone": "Phone Number",
+        "wallet": "Wallet Balance",
+        "status": "Status",
+        "created_at": "Created At",
+        "actions": "Actions"
+      }
+    },
+    "form": {
+      "title": "User Information",
+      "addTitle": "Add New User",
+      "editTitle": "Edit User",
+      "fields": {
+        "username": "Username",
+        "email": "Email",
+        "password": "Password",
+        "confirmPassword": "Confirm Password",
+        "fullname": "Full Name",
+        "phone": "Phone Number",
+        "avatar": "Avatar",
+        "wallet": "Wallet Balance",
+        "status": "Status"
+      },
+      "placeholder": {
+        "username": "Enter username",
+        "email": "Enter email address",
+        "password": "Enter password",
+        "confirmPassword": "Confirm password",
+        "fullname": "Enter full name",
+        "phone": "Enter phone number",
+        "wallet": "Enter wallet balance"
+      }
+    }
+  },
+
+  "awardWinner": {
+    "title": "Award Winner",
+    "award_winner": "Award Winner",
+    "table": {
+      "columns": {
+        "user": "User",
+        "award": "Award",
+        "amount": "Amount",
+        "date": "Date",
+        "status": "Status",
+        "actions": "Actions"
+      }
+    }
+  },
+
+  "systemManagement": {
+    "title": "System Management",
+    "sidebar": {
+      "notificationList": "Notification List",
+      "systemBasicConfig": "System Basic Config"
+    }
+  },
+
+  "articleManagement": {
+    "title": "Article Management",
+    "article_management": "Article Management",
+    "article_category": "Article Category",
+    "button": {
+      "addArticle": "Add Article",
+      "addCategory": "Add Category"
+    },
+    "table": {
+      "columns": {
+        "title": "Title",
+        "category": "Category",
+        "author": "Author",
+        "status": "Status",
+        "published_at": "Published At",
+        "actions": "Actions"
+      }
+    },
+    "form": {
+      "title": "Article Information",
+      "addTitle": "Add New Article",
+      "editTitle": "Edit Article",
+      "fields": {
+        "title": "Title",
+        "category": "Category",
+        "content": "Content",
+        "excerpt": "Excerpt",
+        "featured_image": "Featured Image",
+        "status": "Status",
+        "tags": "Tags"
+      },
+      "placeholder": {
+        "title": "Enter article title",
+        "category": "Select category",
+        "content": "Enter article content",
+        "excerpt": "Enter article excerpt",
+        "tags": "Enter tags separated by commas"
+      }
+    }
+  },
+
+  "autoManagement": {
+    "title": "Auto Management",
+    "auto_management": "Auto Management",
+    "settings": "Auto Settings",
+    "enable_auto": "Enable Auto Mode",
+    "auto_interval": "Auto Interval",
+    "auto_actions": "Auto Actions"
+  },
+
+  "chatCustomerService": {
+    "title": "Customer Service Chat",
+    "sidebar": {
+      "chatCustomerService": "Customer Service Chat"
+    },
+    "button": {
+      "search": "Search",
+      "all": "All",
+      "unread": "Unread",
+      "read": "Read"
+    },
+    "input": {
+      "placeholderSearch": "Search by username or message",
+      "placeholderMessage": "Type your message here..."
+    },
+    "label": {
+      "email": "Email",
+      "phoneNumber": "Phone Number",
+      "status": "Status",
+      "lastOnline": "Last Online",
+      "quickAction": "Quick Actions"
+    }
+  },
+
+  "staffManagement": {
+    "title": "Staff Management",
+    "sidebar": {
+      "staffList": "Staff List",
+      "addStaff": "Add Staff"
+    },
+    "button": {
+      "addStaff": "Add Staff"
+    },
+    "table": {
+      "columns": {
+        "fullname": "Full Name",
+        "username": "Username",
+        "phoneNumber": "Phone Number",
+        "roomName": "Room Name",
+        "role": "Role",
+        "status": "Status",
+        "actions": "Actions"
+      }
+    },
+    "form": {
+      "title": "Add Staff",
+      "editTitle": "Edit Staff",
+      "fields": {
+        "avatar": "Avatar",
+        "role": "Role",
+        "username": "Username",
+        "password": "Password",
+        "fullname": "Full Name",
+        "phoneNumber": "Phone Number",
+        "roomName": "Room Name",
+        "gender": "Gender",
+        "address": "Address",
+        "email": "Email",
+        "status": "Status"
+      },
+      "placeholder": {
+        "avatar": "Select an avatar",
+        "username": "Enter username",
+        "password": "Enter password",
+        "fullname": "Enter full name",
+        "phoneNumber": "Enter phone number",
+        "roomName": "Enter room name",
+        "address": "Enter address",
+        "email": "Enter email address"
+      }
+    }
+  },
+
+  "staffPosition": {
+    "title": "Staff Position",
+    "sidebar": {
+      "staffList": "Position List"
+    },
+    "button": {
+      "add": "Add Position"
+    },
+    "modalTitle": "Add Position",
+    "modalTitleEdit": "Edit Position",
+    "table": {
+      "columns": {
+        "name": "Position Name",
+        "description": "Description",
+        "permissions": "Permissions",
+        "created_at": "Created At",
+        "actions": "Actions"
+      }
+    },
+    "form": {
+      "fields": {
+        "name": "Position Name",
+        "description": "Description"
+      },
+      "placeholder": {
+        "name": "Enter position name",
+        "description": "Enter position description"
+      }
+    }
+  },
+
+  "permissionManagement": {
+    "title": "Permission Management",
+    "save": "Save Permissions",
+    "role": "Role",
+    "permissions": "Permissions",
+    "available": "Available Permissions",
+    "assigned": "Assigned Permissions",
+    "select_role": "Select a role to manage permissions"
+  },
+
+  "notificationManagement": {
+    "title": "Notification Management",
+    "notification_management": "Notification Management",
+    "button": {
+      "addNotification": "Add Notification",
+      "sendNotification": "Send Notification"
+    },
+    "table": {
+      "columns": {
+        "title": "Title",
+        "message": "Message",
+        "type": "Type",
+        "target": "Target",
+        "status": "Status",
+        "created_at": "Created At",
+        "actions": "Actions"
+      }
+    },
+    "form": {
+      "title": "Notification Information",
+      "addTitle": "Add New Notification",
+      "editTitle": "Edit Notification",
+      "fields": {
+        "title": "Title",
+        "message": "Message",
+        "type": "Type",
+        "target": "Target Audience",
+        "scheduled_at": "Scheduled At"
+      },
+      "placeholder": {
+        "title": "Enter notification title",
+        "message": "Enter notification message",
+        "type": "Select notification type",
+        "target": "Select target audience"
+      }
+    }
+  },
+
+  "transactionManagement": {
+    "title": "Transaction Management",
+    "table": {
+      "columns": {
+        "id": "Transaction ID",
+        "user": "User",
+        "type": "Type",
+        "amount": "Amount",
+        "status": "Status",
+        "date": "Date",
+        "description": "Description",
+        "actions": "Actions"
+      }
+    }
+  },
+
+  "orderManagement": {
+    "title": "Order Management",
+    "table": {
+      "columns": {
+        "id": "Order ID",
+        "user": "Customer",
+        "products": "Products",
+        "total": "Total Amount",
+        "status": "Status",
+        "created_at": "Order Date",
+        "actions": "Actions"
+      }
+    },
+    "status": {
+      "pending": "Pending",
+      "processing": "Processing",
+      "shipped": "Shipped",
+      "delivered": "Delivered",
+      "cancelled": "Cancelled"
+    }
+  },
+
+  "uploadManagement": {
+    "title": "Upload Management",
+    "button": {
+      "upload": "Upload File",
+      "selectFile": "Select File"
+    },
+    "messages": {
+      "uploadSuccess": "File uploaded successfully",
+      "uploadFailed": "File upload failed",
+      "invalidFormat": "Invalid file format",
+      "fileTooLarge": "File size too large"
+    },
+    "notification": {
+      "add_button": "Add"
+    }
+  },
+  "notification": {
+    "add_button": "Add"
+  }
+}
